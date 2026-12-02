@@ -10,6 +10,7 @@ In this section, I'm creating rich computer's contents to systematize the new th
 
 - [[C Langauage]]
 - [[Python]]
+- [[Javascript]]
 - [[Java]]
 - [[Rust]]
 
